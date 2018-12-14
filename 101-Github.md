@@ -1,6 +1,6 @@
-# creating your free account
+# Creating your free account
 
-1. go on [github](https://github.com/)
+1. Go on [github](https://github.com/)
 2. Fill in **Username**, **Email **and your **password**. And click the green button.
 
 ![image](https://user-images.githubusercontent.com/12049360/49993857-2703dd80-ff88-11e8-8542-156af80a005b.png)
