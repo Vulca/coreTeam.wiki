@@ -1,4 +1,13 @@
-# 102 Participate to issues
+# How to participate to a project
+> “Always start with an issue” says Job, VP of Product here at GitLab. Before you begin anything else, summarize your ideas in an issue and share it. It’s such a simple rule, but the impact is huge. 
+
+Issues can have endless applications. Just to exemplify, these are some cases for which creating issues are most used:
+
+- Discussing the implementation of a new idea
+- Submitting feature proposals
+- Asking questions
+- Reporting bugs and malfunction
+- Obtaining support
 ## Homework:
 1. Start by watching this: 
 [1.4: GitHub Issues - Git and GitHub for Poets](https://www.youtube.com/watch?v=WMykv2ZMyEQ)
@@ -9,9 +18,12 @@ You can start by browsing issues from **Vulca/coreTeam** repository, here:
 
 ![capture](https://user-images.githubusercontent.com/12049360/50055483-eb1b7480-014f-11e9-992d-7719e489cd23.JPG)
 
-3. You can post a comment to react on any issues. 
+3. You can post a comment to react on any issues, juts look for this at the end of page:  
+![image](https://user-images.githubusercontent.com/12049360/50149717-3e123a80-02bc-11e9-8cc8-aa4004cc8eb1.png)
+
+4. To finish, just create your own issue to present yourself.   
 ![image](https://user-images.githubusercontent.com/12049360/50149106-91838900-02ba-11e9-99e0-ac55fd3fc080.png)
-4. To finish, just create your own issue to present yourself.  
+
 It's always nice to let the community know a bit more about you, explain a bit why you want to join and on what you want to help. 
 
 When creating an new issues, there is a template in place to help you organize your thought. Like that: 
