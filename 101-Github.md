@@ -21,8 +21,13 @@ https://www.markdowntutorial.com/
 6. Explore our Open Issues on Vulca/coreTeam repository.  
 https://github.com/Vulca/coreTeam/issues
 
-
 To get further, here is a general overview   
 
 **Getting Started with GitHub**  
 https://www.youtube.com/watch?v=noZnOSpcjYY
+
+--- 
+![image](https://user-images.githubusercontent.com/12049360/50399573-afe8f900-0780-11e9-8b87-6eab44ba28c7.png)
+
+# Now you are ready to beat this [Boss Level 101](https://github.com/Vulca/coreTeam/wiki/101-boss)
+
